@@ -1,0 +1,2 @@
+场景,profile,workload,kv_hit_rate,fallback_rate,history_kv_hit_rate,danmaku_kv_hit_rate,allow_kv_rate,notes,ok_qps,total_qps,error_rate,p95,p99,mysql_queries_ps,rows_examined_ps,slow_queries_ps,mysql_cpu,io_util,wall_sec,结论一句话
+full_cycle_history,kv_on,full_cycle_history,1.0,0.0,1.0,0.0,0.0,kv_hit_rate来自history,805.3374508042513,805.3374508042513,0.0,37.5,53.5,50.00642233587647,0.0,0.0,6.8,NA,39.734896183013916,MySQL 读压显著下降，但 KV 路径更重，端到端 QPS 有所回落（可接受 trade-off）

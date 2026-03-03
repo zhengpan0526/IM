@@ -1,0 +1,2 @@
+场景,profile,workload,kv_hit_rate,fallback_rate,history_kv_hit_rate,danmaku_kv_hit_rate,allow_kv_rate,notes,ok_qps,total_qps,error_rate,p95,p99,mysql_queries_ps,rows_examined_ps,slow_queries_ps,mysql_cpu,io_util,wall_sec,结论一句话
+db_degrade,mysql_only,db_degrade_80,0.0,0.0,0.0,0.0,0.0,kv_hit_rate来自history,2224.3470367963596,2224.3470367963596,0.0,26.0,37.0,2226.549140362788,0.0,0.0,6.5,NA,44.95701360702515,基线：纯 MySQL 读路径

@@ -1,0 +1,9 @@
+workload=full_cycle_history
+profile=kv_on
+scenario=full_cycle_history
+kv_hit_rate=1.0
+fallback_rate=0.0
+ok_qps=805.3374508042513
+p95=37.5
+p99=53.5
+mysql_queries_ps=50.00642233587647

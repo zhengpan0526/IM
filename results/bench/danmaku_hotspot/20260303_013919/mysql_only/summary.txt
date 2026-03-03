@@ -1,0 +1,6 @@
+scenario=danmaku_hotspot
+backend=mysql_only
+timestamp=20260303_013919
+run_dir=/home/zhengpan/share/Linux/chapter_11/spark_push_3.2/results/bench/danmaku_hotspot/20260303_013919/.tmp/_run_profiles
+workloads=scripts/bench/workloads/danmaku_hotspot_50.json scripts/bench/workloads/danmaku_hotspot_80.json scripts/bench/workloads/danmaku_hotspot_95.json
+summary_csv=/home/zhengpan/share/Linux/chapter_11/spark_push_3.2/results/bench/danmaku_hotspot/20260303_013919/mysql_only/summary.csv

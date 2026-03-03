@@ -1,0 +1,3 @@
+scenario=profiles
+timestamp=20260303_011851
+combined_csv=/home/zhengpan/share/Linux/chapter_11/spark_push_3.2/results/bench/profiles/20260303_011851/summary_combined.csv

@@ -1,0 +1,9 @@
+workload=full_cycle_history
+profile=mysql_only
+scenario=full_cycle_history
+kv_hit_rate=0.0
+fallback_rate=0.0
+ok_qps=1638.9697580660425
+p95=13.5
+p99=23.5
+mysql_queries_ps=1741.0980611155328

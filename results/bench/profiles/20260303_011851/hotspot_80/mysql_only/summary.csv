@@ -1,0 +1,2 @@
+场景,profile,workload,kv_hit_rate,fallback_rate,history_kv_hit_rate,danmaku_kv_hit_rate,allow_kv_rate,notes,ok_qps,total_qps,error_rate,p95,p99,mysql_queries_ps,rows_examined_ps,slow_queries_ps,mysql_cpu,io_util,wall_sec,结论一句话
+hotspot,mysql_only,hotspot_80,0.0,0.0,0.0,0.0,0.0,kv_hit_rate来自history,1692.4487952209647,1692.4487952209647,0.0,38.0,55.5,1692.6518890763912,0.0,0.0,9.3,NA,59.08598256111145,基线：纯 MySQL 读路径

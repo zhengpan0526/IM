@@ -1,0 +1,9 @@
+workload=mixed_10_6
+profile=mysql_only
+scenario=mixed
+kv_hit_rate=0.0
+fallback_rate=0.0
+ok_qps=1965.4054022341966
+p95=8.0
+p99=11.5
+mysql_queries_ps=1965.7002130445317

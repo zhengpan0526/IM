@@ -1,0 +1,9 @@
+workload=hotspot_95
+profile=kv_on
+scenario=hotspot
+kv_hit_rate=1.0
+fallback_rate=0.0
+ok_qps=815.1768332558418
+p95=85.0
+p99=119.0
+mysql_queries_ps=0.09782121999070101

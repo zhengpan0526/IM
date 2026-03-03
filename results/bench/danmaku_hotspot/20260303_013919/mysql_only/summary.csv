@@ -1,0 +1,4 @@
+场景,profile,workload,kv_hit_rate,fallback_rate,history_kv_hit_rate,danmaku_kv_hit_rate,allow_kv_rate,notes,ok_qps,total_qps,error_rate,p95,p99,mysql_queries_ps,rows_examined_ps,slow_queries_ps,mysql_cpu,io_util,wall_sec,结论一句话
+danmaku_hotspot,mysql_only,danmaku_hotspot_50,0.0,1.0,0.0,0.0,1.0,kv_hit_rate来自danmaku,761.5014660292728,761.5014660292728,0.0,11.5,16.0,1317.9443590918863,0.0,0.0,10.3,NA,1.9750454425811768,基线：纯 MySQL 读路径
+danmaku_hotspot,mysql_only,danmaku_hotspot_80,0.0,1.0,0.0,0.0,1.0,kv_hit_rate来自danmaku,792.7571239312061,792.7571239312061,0.0,9.0,10.0,1370.4577940300105,0.0,0.0,10.2,NA,1.8971762657165527,基线：纯 MySQL 读路径
+danmaku_hotspot,mysql_only,danmaku_hotspot_95,0.0,1.0,0.0,0.0,1.0,kv_hit_rate来自danmaku,837.7105076194576,837.7105076194576,0.0,9.0,10.5,1451.5116907289273,0.0,0.0,10.1,NA,1.7953696250915527,基线：纯 MySQL 读路径

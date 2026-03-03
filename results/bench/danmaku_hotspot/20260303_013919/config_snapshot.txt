@@ -1,0 +1,107 @@
+timestamp=20260303_013919
+backend=demo
+logic_host=127.0.0.1
+logic_port=9101
+DANMAKU_FROM_MS=1772501359029
+DANMAKU_TO_MS=1772501959029
+run_dir=/home/zhengpan/share/Linux/chapter_11/spark_push_3.2/results/bench/danmaku_hotspot/20260303_013919/.tmp
+
+[logic.conf]
+listen_addr=0.0.0.0
+listen_port=9100
+http_port=9101
+kafka_brokers=127.0.0.1:9092
+kafka_push_topic=push_to_comet
+kafka_broadcast_topic=broadcast_task
+redis_host=127.0.0.1
+redis_port=6379
+redis_password=
+redis_db=0
+redis_pool_size=16
+mysql_host=localhost
+mysql_port=3306
+mysql_user=root
+mysql_password=123456
+mysql_db=spark_push
+mysql_pool_size=16
+
+# KVStore 连接池（用于 GetHistory 的 KV 分支/弹幕查询 KV 分支等）
+kvstore_host=127.0.0.1
+kvstore_port=9300
+kvstore_timeout_ms=2000
+kvstore_pool_size=16
+kvstore_min_pool_size=4
+kvstore_max_pool_size=64
+kvstore_idle_timeout_ms=30000
+kvstore_enable_auto_grow=true
+
+# 临时回滚：禁用 GetHistory 走 KV，强制回源 MySQL
+disable_kv_history=true
+
+# 弹幕查询是否走 KVStore（ListDanmaku）；默认 false
+enable_kv_danmaku_list=false
+
+# Chat 时间索引
+enable_kv_chat_time_index=true
+enable_kv_chat_read_time_index=false
+# 灰度比例（0~100）
+kv_chat_time_index_gray_percent=0
+
+# 弹幕热点判定（1分钟桶计数）
+#danmaku_hot_threshold_per_min 120
+danmaku_hot_threshold_per_min=10
+danmaku_hot_ttl_sec=300
+danmaku_hot_cnt_ttl_sec=180
+enable_danmaku_hot_gate=true
+
+# HTTP服务器IO线程数
+http_threads=4
+
+# 对象上传网关（Logic -> minio-http-upload）
+enable_object_upload=false
+object_gateway_host=127.0.0.1
+object_gateway_port=9500
+object_gateway_timeout_ms=3000
+object_bucket=uploads
+object_prefix=im-objects
+
+
+[job.conf]
+kafka_brokers=127.0.0.1:9092
+kafka_consumer_group=spark_push_group
+kafka_push_topic=push_to_comet
+kafka_broadcast_topic=broadcast_task
+comet_targets=comet-1=127.0.0.1:9205
+
+# 推送模式: false=可靠的unary RPC, true=流模式(高吞吐但需要重连)
+use_push_stream=false
+
+# MySQL配置（异步落盘）
+mysql_host=localhost
+mysql_port=3306
+mysql_user=root
+mysql_password=123456
+mysql_db=spark_push
+mysql_pool_size=8
+
+#Kvstore 连接池
+kvstore_host=127.0.0.1
+kvstore_port=9300
+kvstore_timeout_ms=2000
+kvstore_pool_size=16
+kvstore_min_pool_size=4
+kvstore_max_pool_size=64
+kvstore_idle_timeout_ms=30000
+kvstore_enable_auto_grow=true
+
+# 持久化写入策略 + 灰度
+persist_write_mode=dual
+persist_gray_scope=room
+persist_gray_rules=room_ids=1001,1002
+
+# Chat 时间索引（默认关闭，保持现有行为）
+enable_kv_chat_time_index=true
+enable_kv_chat_read_time_index=true
+# 灰度比例（0~100）
+kv_chat_time_index_gray_percent=100
+

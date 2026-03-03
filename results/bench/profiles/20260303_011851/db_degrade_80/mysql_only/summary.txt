@@ -1,0 +1,9 @@
+workload=db_degrade_80
+profile=mysql_only
+scenario=db_degrade
+kv_hit_rate=0.0
+fallback_rate=0.0
+ok_qps=2224.3470367963596
+p95=26.0
+p99=37.0
+mysql_queries_ps=2226.549140362788
